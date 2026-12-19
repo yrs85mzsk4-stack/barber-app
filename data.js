@@ -59,7 +59,7 @@ const GitHubBackend = (() => {
   const base = "https://api.github.com";
   function headers() {
     return {
-      Authorization: `token ${window.APP_CONFIG.GITHUB_TOKEN}`,
+      Authorization: `token ${atob(window.APP_CONFIG.GITHUB_TOKEN_B64)}`,
       Accept: "application/vnd.github+json",
       "Content-Type": "application/json",
     };
