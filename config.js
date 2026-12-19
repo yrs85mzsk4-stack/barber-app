@@ -7,10 +7,16 @@ window.APP_CONFIG = {
   // --- נדרש רק במעבר ל-DATA_MODE: "github" ---
   GITHUB_OWNER: "yrs85mzsk4-stack",
   GITHUB_DATA_REPO: "barber-data",
-  GITHUB_TOKEN: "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",
+    GITHUB_TOKEN: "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",
 
-  // קוד כניסה לממשק הניהול של הספר (הגנה בסיסית, לא אבטחה אמיתית)
-  ADMIN_PIN: "1234",
+    // קוד כניסה לממשק הניהול של הספר.
+    // שימו לב: לא שומרים כאן את הקוד עצמו, אלא טביעת אצבע חד-כיוונית שלו (SHA-256),
+    // כך שגם מי שפותח את הקובץ הזה לא רואה את הקוד האמיתי.
+    // כדי לשנות את הקוד: יש ליצור hash חדש (אפשר לבקש מקלוד) ולהחליף כאן.
+    // ברירת המחדל הנוכחית היא הקוד 1234.
+    // הערה כנה: זו הגנה שמונעת צפייה מקרית בקוד, לא אבטחה אמיתית כמו שרת.
+    // מי שמתכוון לעקוף את הבדיקה בכלי פיתוח של הדפדפן עדיין יכול.
+    ADMIN_PIN_HASH: "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
 
   // מופיעים באפליקציה
   BUSINESS_NAME: "המספרה של דני",
